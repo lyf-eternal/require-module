@@ -1,2 +1,2 @@
 # require-module
-repository made for store my custom require luau module
+require files from github repositories. can require private repos files with api key
